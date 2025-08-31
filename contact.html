@@ -10,6 +10,8 @@
             rel="stylesheet"
             xintegrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
             crossorigin="anonymous">
+        <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
         <!-- Google Fonts -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,37 +29,63 @@
             flex-grow: 1;
         }
         /* Custom colors based on your palette */
-        .bg-primary { background-color: #1A2A80 !important; }
-        .bg-secondary { background-color: #3B38A0 !important; }
-        .bg-accent-light { background-color: #7A85C1 !important; }
-        .bg-accent-lighter { background-color: #B2B0E8 !important; }
-        
-        .text-primary { color: #1A2A80 !important; }
-        .text-secondary { color: #3B38A0 !important; }
-        .text-accent-light { color: #7A85C1 !important; }
-        .text-accent-lighter { color: #B2B0E8 !important; }
-
-        .btn-custom-secondary {
-            background-color: #3B38A0;
-            color: #fff;
-            border: 1px solid #3B38A0;
+        .bg-primary {
+            background-color: #06a173 !important;
         }
-        .btn-custom-secondary:hover {
-            background-color: #7A85C1;
+
+        .bg-secondary {
+            background-color: #36cfa1 !important;
+        }
+
+        .bg-accent-light {
+            background-color: #30d4a3 !important;
+        }
+
+        .bg-accent-lighter {
+            background-color: #35eab3 !important;
+        }
+
+        .text-primary {
+            color: #26B68A !important;
+        }
+
+        .text-secondary {
+            color: #1ab788 !important;
+        }
+
+        .text-accent-light {
+            color: #30d4a3 !important;
+        }
+
+        .text-accent-lighter {
+            color: #35eab3 !important;
+        }
+
+        /* Custom Button Style */
+        .btn-custom-secondary {
+            background-color: #26B68A;
             color: #fff;
-            border-color: #7A85C1;
+            border: 1px solid #26B68A;
+        }
+
+        .btn-custom-secondary:hover {
+            background-color: #1ab788;
+            color: #fff;
+            border-color: #1ab788;
         }
 
         /* Navbar Customizations */
         .navbar {
             --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.85%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
         }
+
         .navbar-nav .nav-link {
-            color: rgba(255,255,255,0.8);
+            color: #35eab3;
         }
+
         .navbar-nav .nav-link:hover,
         .navbar-nav .nav-link.active {
-            color: #B2B0E8;
+            color: #30d4a3;
         }
         .navbar-nav .nav-link.active {
             font-weight: 600;
@@ -112,7 +140,7 @@
             <section class="bg-secondary text-white py-5">
                 <div class="container text-center">
                     <h1 class="display-5 fw-bold">Contact Us</h1>
-                    <p class="lead text-accent-lighter">We'd love to hear from
+                    <p class="lead">We'd love to hear from
                         you. Get in touch with us.</p>
                 </div>
             </section>
@@ -256,41 +284,67 @@
 
         <!-- Footer -->
         <footer class="bg-primary text-white mt-auto">
-            <div class="container py-5">
-                <div class="row g-4">
-                    <div class="col-md-6 col-lg-3"><h5 class="fw-bold">About
-                            Us</h5><p class="text-white-50 small">The Department
-                            of Computer Science & Engineering at the University
-                            of Barisal is dedicated to fostering the next
-                            generation of tech leaders.</p></div>
-                    <div class="col-md-6 col-lg-3"><h5 class="fw-bold">Quick
-                            Links</h5><ul class="list-unstyled"><li><a
-                                    href="admission.html"
-                                    class="text-white-50 text-decoration-none">Admission</a></li><li><a
-                                    href="academics.html"
-                                    class="text-white-50 text-decoration-none">Curriculum</a></li><li><a
-                                    href="research.html"
-                                    class="text-white-50 text-decoration-none">Research
-                                    Groups</a></li><li><a
-                                    href="https://bu.ac.bd" target="_blank"
-                                    class="text-white-50 text-decoration-none">University
-                                    Main Site</a></li></ul></div>
-                    <div class="col-md-6 col-lg-3"><h5 class="fw-bold">Contact
-                            Us</h5><address
-                            class="text-white-50 small not-italic">University of
-                            Barisal<br>Barishal-8254, Bangladesh<br>Email: <a
-                                href="mailto:cse@bu.ac.bd"
-                                class="text-white-50">cse@bu.ac.bd</a><br>Phone:
-                            +880-123-456789</address></div>
-                    <div class="col-md-6 col-lg-3"><h5 class="fw-bold">Connect
-                            With Us</h5></div>
+        <div class="container py-5">
+            <div class="row g-4">
+                <!-- About Column -->
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-bold">About Us</h5>
+                    <p class="text-white-50 small">The Department of
+                        Computer Science & Engineering at the University of
+                        Barisal is dedicated to fostering the next
+                        generation of tech leaders.</p>
                 </div>
-                <div
-                    class="text-center text-white-50 small pt-4 mt-4 border-top border-secondary"><p>&copy;
-                        2025 Department of CSE, University of Barisal. All
-                        Rights Reserved.</p></div>
+                <!-- Quick Links Column -->
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-bold">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-white-50 text-decoration-none">About</a></li>
+                        <li><a href="academics.html" class="text-white-50 text-decoration-none">Academics</a></li>
+                        <li><a href="faculty.html" class="text-white-50 text-decoration-none">Faculty
+                                Groups</a></li>
+                        <li><a href="https://bu.ac.bd" target="_blank"
+                                class="text-white-50 text-decoration-none">University
+                                Main Site</a></li>
+                    </ul>
+                </div>
+                <!-- Contact Column -->
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-bold">Contact Us</h5>
+                    <address class="text-white-50 small not-italic">
+                        University of Barisal<br>
+                        Barishal-8254, Bangladesh<br>
+                        Email: <a href="mailto:cse@bu.ac.bd" class="text-white-50">cse@bu.ac.bd</a><br>
+                        Phone: +880-134-6677589
+                    </address>
+                </div>
+                <!-- Social Media Column -->
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-bold">Connect With Us</h5>
+                    <div class="d-flex gap-3">
+                        <a href="https://facebook.com" target="_blank" class="text-white-50 fs-4">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" class="text-white-50 fs-4">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" class="text-white-50 fs-4">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" class="text-white-50 fs-4">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://youtube.com" target="_blank" class="text-white-50 fs-4">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
             </div>
-        </footer>
+            <div class="text-center text-white-50 small pt-4 mt-4 border-top border-secondary">
+                <p>&copy; 2025 Department of CSE, University of Barisal. All
+                    Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
 
         <!-- Bootstrap JS -->
         <script
